@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #0a0e1a;
+  color: white;
+  cursor: none;
+}
+
+::selection {
+  background: #00d9ff;
+  color: black;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(15, 20, 25, 0.6);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.perspective-\[1200px\] {
+  perspective: 1200px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overscroll-behavior: none;
+}
+
+@media (max-width: 768px) {
+  .glass {
+    backdrop-filter: none;
+    background: rgba(15, 20, 25, 0.9);
+  }
+}
+
+
+
